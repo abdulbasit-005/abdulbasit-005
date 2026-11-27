@@ -216,7 +216,8 @@ def card_now(p, c, phone):
             body.append(t(pad + 22, y, line, 16, c["ink"], 500))
     y += 28
     tiles = p["highlights"]
-    cols = 2 if phone else len(tiles)
+    # phone: 2 per row when the count is even, otherwise one full-width tile per row
+    cols = (2 if len(tiles) % 2 == 0 else 1) if phone else len(tiles)
     gap = 12
     tw_ = (w - 2 * pad - gap * (cols - 1)) / cols
     th = 112 if phone else 118
@@ -252,7 +253,17 @@ def status_mark(xr, y, status, c, size):
     return out
 
 
-def card_project(pr, c, phone):
+def card_project(pr, c, phone, right_side):
+    """Project card. Cards sit two per row, so each one carries transparent margin on
+    its inner side and bottom: that is the gap between cards (README can't set CSS)."""
+    inner = card_project_body(pr, c, phone)
+    w = CARD_PHONE_W if phone else CARD_W
+    m = 14 if phone else 16
+    h = int(inner[1])
+    return svg(w + m, h + m, f'<g transform="translate({m if right_side else 0},0)">{inner[0]}</g>', pr["name"])
+
+
+def card_project_body(pr, c, phone):
     w = CARD_PHONE_W if phone else CARD_W
     pad = 18 if phone else 26
     body = []
@@ -287,7 +298,7 @@ def card_project(pr, c, phone):
             b, _ = chip(cx, cy, tech, c, size=12, h=26, mono=True)
             body.append(b)
             cx += cw + 7
-    return svg(w, h, frame(w, h, c, r=14) + "".join(body), pr["name"])
+    return frame(w, h, c, r=14) + "".join(body), h
 
 
 def card_experience(p, c, phone):
@@ -511,8 +522,8 @@ def main():
     md.append(picture("now", f'Right now: {"; ".join(p["now"])}. Highlights: {hl}.'))
 
     cards = []
-    for pr in p["projects"]:
-        write_card(f'project-{pr["id"]}', lambda c, ph, pr=pr: card_project(pr, c, ph))
+    for i, pr in enumerate(p["projects"]):
+        write_card(f'project-{pr["id"]}', lambda c, ph, pr=pr, i=i: card_project(pr, c, ph, i % 2 == 1))
         alt = f'{pr["name"]} ({pr["kind"]}, {STATUS[pr["status"]].lower()}): {pr["summary"]} {"; ".join(pr["points"])}. Built with {", ".join(pr["tech"])}.'
         cards.append(picture(f'project-{pr["id"]}', alt, width="49%", href=pr.get("url")))
     md.append('<p align="center">\n' + "\n".join(cards) + "\n</p>")

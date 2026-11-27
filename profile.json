@@ -22,8 +22,7 @@
   "highlights": [
     { "value": "3", "label": "countries shipped for", "note": "Pakistan, Austria, US" },
     { "value": "<1s", "label": "RAG answers", "note": "PDF chat on embeddings" },
-    { "value": "24/7", "label": "AI voice workflows", "note": "Chatley AI, live" },
-    { "value": "10K+", "label": "games indexed", "note": "GameHub, 95 perf score" }
+    { "value": "24/7", "label": "AI voice workflows", "note": "Chatley AI, live" }
   ],
 
   "projects": [
