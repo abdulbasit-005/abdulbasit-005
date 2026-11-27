@@ -1,185 +1,137 @@
-# Abdul Basit
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Engineer+(Next.js+%2F+Node.js);AI+SaaS+%2B+Automation+Specialist;Building+Scalable+Systems+%26+Clean+Architecture;Production-Ready+Apps+%7C+Real+World+Impact+⚡" />
-</p>
-
-<p align="center">
-  <a href="https://abdulbasit-005.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-000?style=for-the-badge&logo=vercel"/>
-  </a>
-  <a href="mailto:rajaabdulbasit005@gmail.com">
-    <img src="https://img.shields.io/badge/📩 Email-D14836?style=for-the-badge&logo=gmail"/>
-  </a>
-  <a href="https://github.com/abdulbasit-005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://linkedin.com/in/abdulbasit005">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
----
-
-## 🧠 Who I Am
-
-```diff
-+ Full-Stack Engineer specializing in Next.js, TypeScript & Node.js
-+ Built and deployed AI SaaS products (RAG, automation, real-time systems)
-+ Experience with international startups (Austria 🇦🇹, US 🇺🇸)
-+ Strong focus on performance, scalability & clean architecture
-```
-
-I don’t build tutorials — I build **production systems** used in real-world environments.
-
-> Recently worked on AI SaaS platforms with **RAG pipelines, Stripe billing, and real-time streaming systems**.
-
----
-
-## 🚀 Key Projects
-
-### 🧠 DocsNow — AI SaaS (RAG Platform)
-
-**Tech:** Next.js • TypeScript • OpenAI • Prisma • Stripe
-
-* Built full-stack **RAG-based SaaS platform** for chatting with PDFs
-* Implemented **vector similarity search + embeddings**
-* Real-time AI responses using **SSE / streaming**
-* Integrated **Stripe subscriptions & billing system**
-* Designed scalable backend & clean architecture
-
----
-
-### 🤖 Chatley AI (Production System)
-
-**Role:** Core Full-Stack Engineer
-
-* Built **AI voice + multi-channel messaging system**
-* Designed **Next.js dashboards + Node.js backend services**
-* Automated workflows using **n8n + REST APIs**
-* Synced call logs, analytics & appointments into CRMs
-* Designed **multi-tenant MongoDB schemas** for high throughput
-
----
-
-### 📊 Issue Tracker (Full Stack System)
-
-**Tech:** Next.js • Prisma • MySQL • React Query
-
-* Built full CRUD system with **NextAuth authentication**
-* Dashboard with analytics, filters & pagination
-* Reusable UI components using **Radix UI**
-* Clean architecture with scalable schema design
-
----
-
-### 🎮 GameHub (High Performance Frontend)
-
-**Tech:** React • Tailwind • React Query
-
-* Integrated **RAWG API (10K+ games dataset)**
-* Achieved **~95% performance score**
-* Infinite scroll, filtering & search
-* Fully responsive UI system
-
----
-
-### 🏠 Rentistan (Mobile App)
-
-**Tech:** React Native • Firebase
-
-* Rental platform with **chat + booking system**
-* Firebase Auth + Firestore backend
-* Real-time notifications & role-based navigation
-* Optimized for Android performance
-
----
-
-## 💼 Experience
-
-### 🇺🇸 Forthlogic AI — Full Stack Developer (Remote)
-
-**July 2025 – Present**
-
-* Engineered AI SaaS platform with **RAG architecture**
-* Built **sub-second PDF chat system using embeddings**
-* Implemented **Stripe billing + real-time streaming (SSE)**
-
----
-
-### 🇦🇹 JUHUU GmbH — Frontend Developer (Remote)
-
-**Sep 2023 – Mar 2024**
-
-* Built UI for **shared mobility & rental SaaS platform**
-* Developed reusable **React + Tailwind components**
-* Improved booking flows & performance across devices
-* Built **AI image workflows using n8n**
-
----
-
-### 🇵🇰 Alphabase — Full Stack Engineer
-
-**Nov 2024 – Apr 2025**
-
-* Core engineer for **Chatley AI system**
-* Built dashboards, backend services & automation pipelines
-* Designed scalable database schemas & integrations
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-TypeScript • JavaScript • HTML • CSS
-
-### Frontend
-
-React.js • Next.js • Tailwind • Shadcn/UI • Material UI
-
-### Backend
-
-Node.js • Express • REST APIs
-
-### Databases
-
-MongoDB • MySQL • Prisma • Firebase
-
-### Tools
-
-Git • Vercel • n8n • Figma • Framer
-
----
-
-## ⚙️ What I Actually Focus On
-
-```js
-const engineer = {
-  focus: [
-    "Scalable Architecture",
-    "AI SaaS Systems",
-    "Automation Workflows",
-    "Performance Optimization",
-    "Clean Code"
-  ]
-};
-```
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">  <img src="https://streak-stats.demolab.com?user=abdulbasit-005&theme=tokyonight&hide_border=true"/> </p>
-
----
-
-## 📬 Contact
-
-* 📧 [rajaabdulbasit005@gmail.com](mailto:rajaabdulbasit005@gmail.com)
-* 📍 Islamabad, Pakistan
-* 💼 Open to remote roles & freelance
-
----
-
-⭐ *If you're building something serious — let's talk.*
+{
+  "username": "abdulbasit-005",
+  "name": "Abdul Basit",
+  "title": "Full-Stack Engineer",
+  "tagline": "Next.js, TypeScript and Node.js. I build AI SaaS: voice agents, RAG and automation.",
+  "location": "Islamabad, Pakistan",
+  "open_to": "Open to remote roles and freelance",
+
+  "links": {
+    "portfolio": "https://abdulbasit-005.vercel.app/",
+    "linkedin": "https://www.linkedin.com/in/abdulbasit005",
+    "email": "rajaabdulbasit005@gmail.com",
+    "resume": "assets/resume.pdf"
+  },
+
+  "now": [
+    "Full-stack developer at Forthlogic AI (remote, US), building Chatley AI",
+    "Next.js dashboards and Node.js services for 24/7 AI voice agents",
+    "Syncing calls, bookings and analytics into client CRMs with n8n"
+  ],
+
+  "highlights": [
+    { "value": "3", "label": "countries shipped for", "note": "Pakistan, Austria, US" },
+    { "value": "<1s", "label": "RAG answers", "note": "PDF chat on embeddings" },
+    { "value": "24/7", "label": "AI voice workflows", "note": "Chatley AI, live" },
+    { "value": "10K+", "label": "games indexed", "note": "GameHub, 95 perf score" }
+  ],
+
+  "projects": [
+    {
+      "id": "chatley",
+      "name": "Chatley AI",
+      "kind": "Production",
+      "status": "private",
+      "url": "https://www.chatley.ai/",
+      "summary": "AI voice and multi-channel messaging agents that run 24/7.",
+      "points": ["Next.js dashboards, Node.js services", "n8n pipelines into client CRMs", "Multi-tenant MongoDB schemas"],
+      "tech": ["Next.js", "Node.js", "MongoDB", "n8n"]
+    },
+    {
+      "id": "docsnow",
+      "name": "DocsNow",
+      "kind": "AI SaaS",
+      "status": "private",
+      "url": null,
+      "summary": "Chat with your PDFs: a full RAG SaaS with paid plans.",
+      "points": ["Embeddings and vector search", "Streaming answers over SSE", "Stripe subscriptions"],
+      "tech": ["Next.js", "OpenAI", "Prisma", "Stripe"]
+    },
+    {
+      "id": "issues",
+      "name": "Issue Tracker",
+      "kind": "Full stack",
+      "status": "live",
+      "url": "https://issuetracker005.vercel.app",
+      "repo": "https://github.com/abdulbasit-005/issue-tracker",
+      "summary": "Issue tracking with auth, dashboards and charts.",
+      "points": ["NextAuth-secured CRUD APIs", "Recharts dashboard, filters, paging", "Prisma on MySQL"],
+      "tech": ["Next.js", "Prisma", "MySQL", "Radix UI"]
+    },
+    {
+      "id": "gamehub",
+      "name": "GameHub",
+      "kind": "Frontend",
+      "status": "live",
+      "url": "https://gamehub-new.vercel.app/",
+      "repo": "https://github.com/abdulbasit-005/game-hub",
+      "summary": "Game discovery over 10K+ titles from the RAWG API.",
+      "points": ["Categories, search, game details", "React Query caching", "95 performance score"],
+      "tech": ["React", "React Query", "Chakra UI"]
+    },
+    {
+      "id": "rentistan",
+      "name": "Rentistan",
+      "kind": "Mobile",
+      "status": "repo",
+      "url": "https://github.com/abdulbasit-005/Rentistan--A-Rental-App-in-React-Native-via-Expo",
+      "summary": "Rental management app for tenants and managers.",
+      "points": ["Firebase Auth and Firestore", "Tenant-manager messaging", "Push notifications"],
+      "tech": ["React Native", "Expo", "Firebase"]
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "kind": "Website",
+      "status": "live",
+      "url": "https://abdul-basit-portfolio-website.vercel.app/",
+      "repo": "https://github.com/abdulbasit-005/Personal-Portfolio-Website",
+      "summary": "My personal site, open source and starred by others.",
+      "points": ["Built with Next.js and TypeScript", "Responsive on every screen", "Deployed on Vercel"],
+      "tech": ["Next.js", "TypeScript", "Tailwind"]
+    }
+  ],
+
+  "experience": [
+    {
+      "company": "Forthlogic AI",
+      "role": "Full-Stack Developer",
+      "where": "Remote, United States",
+      "start": "Jul 2025",
+      "end": "Present",
+      "points": ["Core engineer on Chatley AI", "Dashboards, services and n8n CRM sync"]
+    },
+    {
+      "company": "Alphabase",
+      "role": "Frontend Developer Intern",
+      "where": "NSTP, Islamabad",
+      "start": "Nov 2024",
+      "end": "Apr 2025",
+      "points": ["Next.js UI for AI applications", "AI image workflows with n8n"]
+    },
+    {
+      "company": "JUHUU GmbH",
+      "role": "Frontend Developer",
+      "where": "Remote, Austria",
+      "start": "Sep 2023",
+      "end": "Mar 2024",
+      "points": ["Shared-mobility booking flows", "Reusable React and Tailwind UI"]
+    }
+  ],
+
+  "education": { "degree": "BS Information Technology", "school": "University of Chakwal", "years": "2020 - 2024" },
+
+  "stack": [
+    { "group": "Frontend", "items": ["Next.js", "React", "TypeScript", "Tailwind", "shadcn/ui", "Material UI", "React Query"] },
+    { "group": "Backend", "items": ["Node.js", "Express", "REST APIs", "NextAuth", "OAuth", "Stripe"] },
+    { "group": "AI", "items": ["OpenAI", "RAG", "Embeddings", "Vercel AI SDK", "SSE streaming", "n8n"] },
+    { "group": "Data", "items": ["MongoDB", "MySQL", "Prisma", "Firebase"] },
+    { "group": "Mobile", "items": ["React Native", "Expo"] },
+    { "group": "Tools", "items": ["Git", "Vercel", "Figma", "Framer"] }
+  ],
+
+  "github": {
+    "show_activity": true,
+    "note": "Most of my production work lives in private repos."
+  }
+}
